@@ -6,6 +6,8 @@
 
 ### Customize
 - [How to use DK PDF templates in your Theme](https://github.com/Dinamiko/dk-pdf/wiki/Customize#how-to-use-dk-pdf-templates-in-your-theme)
+- [How to add custom fonts](https://github.com/Dinamiko/dk-pdf/wiki/Customize#how-to-add-custom-fonts)
+
 
 ### Developers
 - [Hooks](https://github.com/Dinamiko/dk-pdf/wiki/Hooks)
