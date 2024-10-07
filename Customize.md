@@ -22,7 +22,7 @@ Copy `plugins/dk-pdf/templates/dkpdf-index.php` to `themes/your-child-theme/dkpd
 ```
 [More info about Child Themes](https://developer.wordpress.org/themes/advanced-topics/child-themes/) (WordPress Theme Handbook)
 
-#@ How to add custom fonts
+## How to add custom fonts
 
 Since version 1.9.6, DK PDF allows you to add custom fonts to the PDF easily using `dkpdf_mpdf_font_dir` and `dkpdf_mpdf_font_data` filters.
 
