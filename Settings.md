@@ -3,7 +3,7 @@
 ![Button Settings screenshot](images/button-settings.jpg "Button Settings")
 
 ### Button text
-Text in the button, also can be modified in plugin dkpdf-button template, see [How to use DK PDF templates in your Theme]() for more info.
+Text in the button, also can be modified in plugin dkpdf-button template, see [How to use DK PDF templates in your Theme](https://github.com/Dinamiko/dk-pdf/wiki/Customize#how-to-use-dk-pdf-templates-in-your-theme) for more info.
 
 ### Post types to apply
 Select post types to show pdf button.
