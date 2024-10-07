@@ -1,4 +1,4 @@
-## Button Settings
+## PDF Button Settings
 
 ![Button Settings screenshot](images/button-settings.jpg "Button Settings")
 <p style="margin-top:-1em"><small><em>Button Settings</em></small></p>
