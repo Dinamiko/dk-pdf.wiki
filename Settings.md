@@ -1,7 +1,6 @@
 ## PDF Button
 
 ![Button Settings screenshot](images/button-settings.jpg "Button Settings")
-<p style="margin-top:-1em"><small><em>Button Settings</em></small></p>
 
 ### Button text
 Text in the button, also can be modified in plugin dkpdf-button template, see [How to use DK PDF templates in your Theme]() for more info.
@@ -33,7 +32,6 @@ Text align property of the button.
 ## PDF Setup
 
 ![PDF Setup Settings screenshot](images/setup-settings.jpg "PDF Setup Settings")
-<p style="margin-top:-1em"><small><em>PDF Setup Settings</em></small></p>
 
 ### Page orientation
 Selects the format of the PDF: Horizontal or Vertical.
@@ -53,7 +51,6 @@ Used in dkpdf-columns shortcode. Columns will be written successively, there wil
 ## Header & Footer Settings
 
 ![Header & Footer Settings screenshot](images/header-footer-settings.jpg "Header & Footer Settings")
-<p style="margin-top:-1em"><small><em>Header & Footer Settings</em></small></p>
 
 ### Header logo
 Upload any image you like here, for example a logo.
@@ -76,7 +73,6 @@ Displays pagination in the footer.
 ## CSS Settings
 
 ![CSS Settings screenshot](images/css-settings.jpg "CSS Settings")
-<p style="margin-top:-1em"><small><em>CSS Settings</em></small></p>
 
 ### PDF Custom CSS
 Allow adding custom CSS to the PDF.
