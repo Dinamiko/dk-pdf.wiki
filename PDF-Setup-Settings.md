@@ -1,4 +1,4 @@
-# PDF Setup Settings
+## PDF Setup Settings
 
 ![PDF Setup Settings screenshot](images/setup-settings.jpg "PDF Setup Settings")
 <p style="margin-top:-1em"><small><em>PDF Setup Settings</em></small></p>
