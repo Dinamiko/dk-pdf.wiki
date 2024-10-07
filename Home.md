@@ -1,4 +1,4 @@
-### Configuration
+### Settings
 - [PDF Button Settings](https://github.com/Dinamiko/dk-pdf/wiki/Configuration#button-settings)
 
 ### Developers
